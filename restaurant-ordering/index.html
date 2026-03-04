@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>McDonald's - Main Course</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ronald.css">
+</head>
+<body>
+    <img src="ronald.jfif" alt="">
+<header>
+    <h1>McDonald's</h1>
+    <img src="logo.png" alt="">
+    <nav>
+        <a href="index.html">Burgers & Meals</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="dessert.html">Dessert</a>
+    </nav>
+</header>
+
+
+<section class="menu">
+    <h2>Main Course</h2>
+
+    <div class="item">
+        <img src="big.webp" alt="Big Mac" class="item-image">
+        <span>Big Mac (₱220)</span>
+        <input type="number" id="bigMacQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <img src="1pc Chicken McDo wRice.jfif" alt="Chicken" class="item-image">
+        <span>1pc Chicken McDo w/ Rice (₱115)</span>
+        <input type="number" id="chickenQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <img src="McSpaghetti.jfif" alt="McSpaghetti" class="item-image">
+        <span>McSpaghetti (₱75)</span>
+        <input type="number" id="spagQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <img src="Quarter Pounder w Cheese.jfif" alt="Quarter Pounder" class="item-image">
+        <span>Quarter Pounder w/ Cheese (₱190)</span>
+        <input type="number" id="qpQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <img src="Cheeseburger Deluxe.jfif" alt="Cheeseburger Deluxe" class="item-image">
+        <span>Cheeseburger Deluxe (₱110)</span>
+        <input type="number" id="cheeseDeluxeQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <img src="6pc McNuggets.jfif" alt="6pc McNuggets" class="item-image">
+        <span>6pc McNuggets (₱150)</span>
+        <input type="number" id="nuggetsQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <img src="Filet-O-Fish.jfif" alt="Filet-O-Fish" class="item-image">
+        <span>Filet-O-Fish (₱165)</span>
+        <input type="number" id="fishQty" min="0" value="0">
+    </div>
+
+    <button onclick="computeBurgers()">Place Order</button>
+
+    <h3>Total: ₱<span id="totalBurgers">0</span></h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>     

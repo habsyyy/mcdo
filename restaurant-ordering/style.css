@@ -1,0 +1,115 @@
+body {
+    font-family: 'Arial', sans-serif;
+    
+    background-color: #ffc72c; 
+    
+    
+    background-image: url('logo.png'); 
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-position: center; 
+    background-size: 40%; 
+    
+    
+    background-blend-mode: soft-light; 
+    
+    margin: 0;
+}
+
+header {
+    background-color: #da291c; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #ffc72c;
+}
+
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 5px;
+    padding: 8px 15px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: white; 
+    color: #da291c;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.menu {
+    background: rgba(255, 255, 255, 0.95); 
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.2); 
+    position: relative; 
+}
+
+h2 {
+    color: #da291c;
+    text-align: center;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+    font-size: 1.1em;
+}
+
+
+.item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.item img:hover {
+    transform: scale(1.15);
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.3);
+}
+
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #da291c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #b12016;
+}
+
+h3 {
+    text-align: center;
+    margin-top: 20px;
+}

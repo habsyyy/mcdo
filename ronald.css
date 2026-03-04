@@ -1,0 +1,17 @@
+/* Ronald McDonald Styling */
+.ronald-side {
+    position: fixed; /* Mananatili sa gilid kahit mag-scroll */
+    left: 20px;      /* Distansya sa kaliwa */
+    bottom: 0;       /* Nakatapak sa ilalim ng screen */
+    width: 250px;    /* Laki ni Ronald, adjust mo na lang kung masyadong malaki */
+    z-index: -1;     /* Nilagay ko sa likod para hindi niya matakpan yung menu card */
+    filter: drop-shadow(5px 5px 15px rgba(0,0,0,0.3)); /* Konting shadow para maganda */
+    pointer-events: none; /* Para hindi siya ma-click at hindi makaabala sa buttons */
+}
+
+/* Kapag maliit ang screen (Mobile), itago natin si Ronald para hindi masikip */
+@media (max-width: 800px) {
+    .ronald-side {
+        display: none;
+    }
+}

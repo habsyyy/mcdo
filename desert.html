@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>McDonald's - Dessert</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ronald.css">
+</head>
+<body>
+
+<header>
+    <h1>McDonald's</h1>
+    <img src="logo.png" alt="">
+    <nav>
+        <a href="index.html">Burgers</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="desert.html">Dessert</a>
+    </nav>
+</header>
+
+<section class="menu">
+    <h2>Desserts</h2>
+
+    <div class="item">
+        <img src="McFlurry.jfif" alt="McFlurry" class="item-image">
+        <span>McFlurry (₱60)</span>
+        <input type="number" id="mcflurryQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <img src="Apple Pie.jfif" alt="Apple Pie" class="item-image">
+        <span>Apple Pie (₱45)</span>
+        <input type="number" id="pieQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <img src="Hot Fudge Sundae.jfif" alt="Hot Fudge Sundae" class="item-image">
+        <span>Hot Fudge Sundae (₱50)</span>
+        <input type="number" id="sundaeQty" min="0" value="0">
+    </div>
+
+    <button onclick="computeDesserts()">Place Order</button>
+
+    <h3>Total: ₱<span id="totalDesserts">0</span></h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
